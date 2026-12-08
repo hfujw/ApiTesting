@@ -1,0 +1,6 @@
+*.xml
+*.pyc
+__pycache__/
+.pytest_cache/
+logs/
+PyDemo/report/
